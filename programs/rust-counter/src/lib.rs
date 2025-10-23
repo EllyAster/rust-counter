@@ -10,6 +10,21 @@ pub mod rust_counter {
         msg!("Greetings from: {:?}", ctx.program_id);
         Ok(())
     }
+
+
+    //Store value that is to be counted
+
+
+    //Call function to loop and count 
+
+
+
+    //Update or Return End Value
+    //Value is stored within an Account? 
+
+
+    //Reset Stored value to 0
+
 }
 
 #[derive(Accounts)]
