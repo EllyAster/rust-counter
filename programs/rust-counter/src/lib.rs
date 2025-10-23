@@ -6,16 +6,19 @@ declare_id!("3zuqLSCAWcZLQMs5xPmx9fmNadGnuG1sUqk2GtT5LuRD");
 pub mod rust_counter {
     use super::*;
 
+
+    //Logic of setting start to 0 will occur here
     pub fn initialize(ctx: Context<Initialize>) -> Result<()> {
         msg!("Greetings from: {:?}", ctx.program_id);
         Ok(())
     }
 
 
-    //Store value that is to be counted
+    //Fn to increment count
+    pub fn increment(){
 
+    }
 
-    //Call function to loop and count 
 
 
 
